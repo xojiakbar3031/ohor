@@ -39,4 +39,4 @@ Products, prices and the Telegram username live in `src/products.js`.
 - Walnut texture: Poly Haven (CC0)
 - Fonts: Bodoni Moda, Hanken Grotesk (SIL OFL)
 
-Code: MIT
+Code: MIT. The MIT licence covers the code only; the model, photographs and fonts keep the licences above.
